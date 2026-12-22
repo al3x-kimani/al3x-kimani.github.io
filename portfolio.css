@@ -652,6 +652,11 @@ img {
     font-size: 16px;
 }
 
+.earthquake-image {
+    background-image:
+        linear-gradient(rgba(9,13,18,.1), rgba(9,13,18,.4)),
+        url("img/EQ.png");
+}
 .flood-image {
     background-image:
         linear-gradient(rgba(9,13,18,.1), rgba(9,13,18,.4)),
