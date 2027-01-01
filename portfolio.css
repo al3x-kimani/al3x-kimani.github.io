@@ -654,7 +654,7 @@ img {
 .geology-image {
     background-image:
         linear-gradient(rgba(9,13,18,.1), rgba(9,13,18,.4)),
-        url("img/render.png");
+        url("img/newGLG.png");
 }
 .earthquake-image {
     background-image:
