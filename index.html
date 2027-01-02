@@ -20,6 +20,118 @@
 
     <!-- ICONS -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <style>
+        /* Certifications and Resources additions */
+        .certification-card,
+        .resource-card {
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: 14px;
+            padding: 25px;
+            transition: transform 0.3s ease, border-color 0.3s ease;
+        }
+
+        .certification-card:hover,
+        .resource-card:hover {
+            transform: translateY(-5px);
+            border-color: rgba(164, 231, 106, 0.45);
+        }
+
+        .certification-card {
+            display: flex;
+            align-items: center;
+            gap: 22px;
+            flex-wrap: wrap;
+        }
+
+        .certification-icon,
+        .resource-icon {
+            color: var(--accent);
+            font-size: 28px;
+        }
+
+        .certification-info {
+            flex: 1;
+            min-width: 220px;
+        }
+
+        .certification-info h3,
+        .resource-card h3 {
+            color: var(--text);
+            font-family: var(--font-heading);
+            margin-bottom: 9px;
+        }
+
+        .certification-info p,
+        .resource-card p {
+            color: var(--muted);
+            font-size: 13px;
+            line-height: 1.7;
+        }
+
+        .resources-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 22px;
+        }
+
+        .resource-card {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+        }
+
+        .resource-icon {
+            width: 48px;
+            height: 48px;
+            display: grid;
+            place-items: center;
+            background: rgba(164, 231, 106, 0.08);
+            border-radius: 10px;
+            margin-bottom: 18px;
+        }
+
+        .resource-links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px 16px;
+            margin-top: 18px;
+        }
+
+        .resource-links a {
+            color: var(--accent);
+            font-size: 12px;
+            font-weight: 600;
+            transition: color 0.3s ease;
+        }
+
+        .resource-links a:hover {
+            color: var(--text);
+            text-decoration: underline;
+        }
+
+        @media (max-width: 768px) {
+            .resources-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .certification-card {
+                align-items: flex-start;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .certification-card {
+                flex-direction: column;
+            }
+
+            .certification-card .btn {
+                width: 100%;
+            }
+        }
+    </style>
+
 </head>
 
 <body>
@@ -46,6 +158,10 @@
                 <li><a href="#projects" class="nav-link">Projects</a></li>
 
                 <li><a href="#skills" class="nav-link">Skills</a></li>
+
+                <li><a href="#certifications" class="nav-link">Certifications</a></li>
+
+                <li><a href="#resources" class="nav-link">Resources</a></li>
 
                 <li><a href="#experience" class="nav-link">Experience</a></li>
 
@@ -1243,6 +1359,318 @@
 </section>
 
 
+
+<!-- ================= CERTIFICATIONS ================= -->
+
+<section class="section certifications-section" id="certifications">
+
+    <div class="container">
+
+        <div class="section-heading reveal">
+
+            <span class="section-label">04 / PROFESSIONAL DEVELOPMENT</span>
+
+            <h2>Certifications & <span class="accent">Training</span></h2>
+
+            <p>
+                A collection of professional certificates and training
+                in data analytics, artificial intelligence, GIS,
+                technology, and related fields.
+            </p>
+
+        </div>
+
+        <div class="certification-card reveal">
+
+            <div class="certification-icon">
+                <i class="fas fa-folder-open"></i>
+            </div>
+
+            <div class="certification-info">
+                <h3>My Certificates</h3>
+                <p>
+                    Explore my completed courses, professional certificates,
+                    and training achievements in one place.
+                </p>
+            </div>
+
+            <!-- Replace this URL with your public Google Drive folder link. -->
+            <a href="YOUR_GOOGLE_DRIVE_FOLDER_LINK"
+               class="btn btn-primary"
+               target="_blank"
+               rel="noopener noreferrer">
+                View Certificates
+                <i class="fas fa-arrow-up-right-from-square"></i>
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= RESOURCES ================= -->
+
+<section class="section resources-section" id="resources">
+
+    <div class="container">
+
+        <div class="section-heading reveal">
+
+            <span class="section-label">05 / LEARNING & TECHNOLOGY</span>
+
+            <h2>Resources & <span class="accent">Tools</span></h2>
+
+            <p>
+                Platforms, tools, datasets, and technical documentation
+                relevant to geospatial technology, remote sensing,
+                field data collection, programming, and data analytics.
+            </p>
+
+        </div>
+
+        <div class="resources-grid">
+
+            <!-- FIELD DATA COLLECTION -->
+
+            <article class="resource-card reveal">
+
+                <div class="resource-icon">
+                    <i class="fas fa-clipboard-list"></i>
+                </div>
+
+                <h3>Field Data Collection</h3>
+
+                <p>
+                    Digital tools for creating forms, collecting,
+                    and managing field data.
+                </p>
+
+                <div class="resource-links">
+                    <a href="https://www.kobotoolbox.org/"
+                       target="_blank" rel="noopener noreferrer">KoboToolbox ↗</a>
+
+                    <a href="https://www.google.com/forms/about/"
+                       target="_blank" rel="noopener noreferrer">Google Forms ↗</a>
+
+                    <a href="https://qfield.org/"
+                       target="_blank" rel="noopener noreferrer">QField ↗</a>
+
+                    <a href="https://www.surveycto.com/"
+                       target="_blank" rel="noopener noreferrer">SurveyCTO ↗</a>
+                </div>
+
+            </article>
+
+
+            <!-- OPEN MAPPING & HUMANITARIAN MAPPING -->
+
+            <article class="resource-card reveal">
+
+                <div class="resource-icon">
+                    <i class="fas fa-map-location-dot"></i>
+                </div>
+
+                <h3>Open Mapping</h3>
+
+                <p>
+                    Open geographic data and collaborative
+                    humanitarian mapping initiatives.
+                </p>
+
+                <div class="resource-links">
+                    <a href="https://www.hotosm.org/"
+                       target="_blank" rel="noopener noreferrer">HOTOSM ↗</a>
+
+                    <a href="https://www.openstreetmap.org/"
+                       target="_blank" rel="noopener noreferrer">OpenStreetMap ↗</a>
+
+                    <a href="https://tasks.hotosm.org/"
+                       target="_blank" rel="noopener noreferrer">HOT Tasking Manager ↗</a>
+
+                    <a href="https://maproulette.org/"
+                       target="_blank" rel="noopener noreferrer">MapRoulette ↗</a>
+                </div>
+
+            </article>
+
+
+            <!-- GIS & REMOTE SENSING -->
+
+            <article class="resource-card reveal">
+
+                <div class="resource-icon">
+                    <i class="fas fa-earth-africa"></i>
+                </div>
+
+                <h3>GIS & Remote Sensing</h3>
+
+                <p>
+                    Desktop GIS software and cloud platforms
+                    for geospatial analysis.
+                </p>
+
+                <div class="resource-links">
+                    <a href="https://qgis.org/"
+                       target="_blank" rel="noopener noreferrer">QGIS ↗</a>
+
+                    <a href="https://www.arcgis.com/"
+                       target="_blank" rel="noopener noreferrer">ArcGIS ↗</a>
+
+                    <a href="https://earthengine.google.com/"
+                       target="_blank" rel="noopener noreferrer">Google Earth Engine ↗</a>
+
+                    <a href="https://www.sentinel-hub.com/"
+                       target="_blank" rel="noopener noreferrer">Sentinel Hub ↗</a>
+                </div>
+
+            </article>
+
+
+            <!-- SATELLITE DATA & DATASETS -->
+
+            <article class="resource-card reveal">
+
+                <div class="resource-icon">
+                    <i class="fas fa-satellite"></i>
+                </div>
+
+                <h3>Satellite Data & Datasets</h3>
+
+                <p>
+                    Open Earth observation data for environmental
+                    monitoring and spatial research.
+                </p>
+
+                <div class="resource-links">
+                    <a href="https://dataspace.copernicus.eu/"
+                       target="_blank" rel="noopener noreferrer">Copernicus Data Space ↗</a>
+
+                    <a href="https://earthexplorer.usgs.gov/"
+                       target="_blank" rel="noopener noreferrer">USGS EarthExplorer ↗</a>
+
+                    <a href="https://www.chc.ucsb.edu/data/chirps"
+                       target="_blank" rel="noopener noreferrer">CHIRPS ↗</a>
+
+                    <a href="https://dynamicworld.app/"
+                       target="_blank" rel="noopener noreferrer">Dynamic World ↗</a>
+
+                    <a href="https://www.worldclim.org/"
+                       target="_blank" rel="noopener noreferrer">WorldClim ↗</a>
+
+                    <a href="https://www.isric.org/explore/soilgrids"
+                       target="_blank" rel="noopener noreferrer">SoilGrids ↗</a>
+                </div>
+
+            </article>
+
+
+            <!-- PROGRAMMING & SPATIAL DATA -->
+
+            <article class="resource-card reveal">
+
+                <div class="resource-icon">
+                    <i class="fas fa-code"></i>
+                </div>
+
+                <h3>Programming & Spatial Data</h3>
+
+                <p>
+                    Programming libraries, notebooks, and databases
+                    for working with spatial information.
+                </p>
+
+                <div class="resource-links">
+                    <a href="https://geopandas.org/"
+                       target="_blank" rel="noopener noreferrer">GeoPandas ↗</a>
+
+                    <a href="https://rasterio.readthedocs.io/"
+                       target="_blank" rel="noopener noreferrer">Rasterio ↗</a>
+
+                    <a href="https://postgis.net/"
+                       target="_blank" rel="noopener noreferrer">PostGIS ↗</a>
+
+                    <a href="https://colab.research.google.com/"
+                       target="_blank" rel="noopener noreferrer">Google Colab ↗</a>
+
+                    <a href="https://github.com/"
+                       target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+                </div>
+
+            </article>
+
+
+            <!-- DATA ANALYTICS & AI -->
+
+            <article class="resource-card reveal">
+
+                <div class="resource-icon">
+                    <i class="fas fa-chart-line"></i>
+                </div>
+
+                <h3>Data Analytics & AI</h3>
+
+                <p>
+                    Resources for data analysis, visualisation,
+                    machine learning, and AI-assisted workflows.
+                </p>
+
+                <div class="resource-links">
+                    <a href="https://powerbi.microsoft.com/"
+                       target="_blank" rel="noopener noreferrer">Power BI ↗</a>
+
+                    <a href="https://scikit-learn.org/"
+                       target="_blank" rel="noopener noreferrer">Scikit-learn ↗</a>
+
+                    <a href="https://www.kaggle.com/"
+                       target="_blank" rel="noopener noreferrer">Kaggle ↗</a>
+
+                    <a href="https://huggingface.co/"
+                       target="_blank" rel="noopener noreferrer">Hugging Face ↗</a>
+                </div>
+
+            </article>
+
+
+            <!-- GEOAI & AI-ASSISTED MAPPING -->
+
+            <article class="resource-card reveal">
+
+                <div class="resource-icon">
+                    <i class="fas fa-brain"></i>
+                </div>
+
+                <h3>GeoAI & AI-assisted Mapping</h3>
+
+                <p>
+                    Open-source projects and research resources
+                    at the intersection of AI and geospatial data.
+                </p>
+
+                <div class="resource-links">
+                    <a href="https://github.com/facebookresearch/segment-anything"
+                       target="_blank" rel="noopener noreferrer">Segment Anything ↗</a>
+
+                    <a href="https://github.com/microsoft/torchgeo"
+                       target="_blank" rel="noopener noreferrer">TorchGeo ↗</a>
+
+                    <a href="https://github.com/OSGeo"
+                       target="_blank" rel="noopener noreferrer">OSGeo ↗</a>
+
+                    <a href="https://www.hotosm.org/"
+                       target="_blank" rel="noopener noreferrer">HOTOSM ↗</a>
+                </div>
+
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+
 <!-- ================= EXPERIENCE ================= -->
 
 <section class="section experience-section" id="experience">
@@ -1251,7 +1679,7 @@
 
         <div class="section-heading reveal">
 
-            <span class="section-label">04 / EXPERIENCE</span>
+            <span class="section-label">06 / EXPERIENCE</span>
 
             <h2>Learning through <span class="accent">experience.</span></h2>
 
@@ -1382,7 +1810,7 @@
 
         <div class="section-heading reveal">
 
-            <span class="section-label">05 / CONTACT</span>
+            <span class="section-label">07 / CONTACT</span>
 
             <h2>Let's connect & <span class="accent">collaborate.</span></h2>
 
