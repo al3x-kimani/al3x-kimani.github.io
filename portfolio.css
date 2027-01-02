@@ -1345,3 +1345,221 @@ img {
     }
 
 }
+
+/* =========================================
+   CERTIFICATIONS
+   Uses the existing portfolio theme variables.
+========================================= */
+
+.certifications-section {
+    background: var(--bg-secondary);
+}
+
+.certifications-container {
+    display: flex;
+    justify-content: center;
+}
+
+.certification-card {
+    width: min(620px, 100%);
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    padding: 30px;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 13px;
+    transition: border-color 0.3s ease, transform 0.3s ease;
+}
+
+.certification-card:hover {
+    border-color: rgba(164, 231, 106, 0.35);
+    transform: translateY(-4px);
+}
+
+.certification-icon {
+    width: 54px;
+    height: 54px;
+    flex: 0 0 54px;
+    display: grid;
+    place-items: center;
+    color: var(--accent);
+    background: rgba(164, 231, 106, 0.08);
+    border: 1px solid rgba(164, 231, 106, 0.18);
+    border-radius: 12px;
+    font-size: 21px;
+}
+
+.certification-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.certification-content h3,
+.certification-card h3 {
+    font-family: var(--font-heading);
+    font-size: 18px;
+    margin-bottom: 7px;
+}
+
+.certification-content p,
+.certification-card p {
+    color: var(--muted);
+    font-size: 13px;
+    margin-bottom: 17px;
+}
+
+.certification-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    padding: 11px 17px;
+    color: #101710;
+    background: var(--accent);
+    border-radius: 7px;
+    font-size: 12px;
+    font-weight: 700;
+    transition: background 0.3s ease, transform 0.3s ease;
+}
+
+.certification-button:hover {
+    background: var(--accent-dark);
+    transform: translateY(-2px);
+}
+
+/* =========================================
+   RESOURCES
+========================================= */
+
+.resources-section {
+    background: var(--bg);
+}
+
+.resources-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.resource-card {
+    min-width: 0;
+    padding: 27px;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 13px;
+    transition: border-color 0.3s ease, transform 0.3s ease;
+}
+
+.resource-card:hover {
+    border-color: rgba(164, 231, 106, 0.3);
+    transform: translateY(-4px);
+}
+
+.resource-card h3 {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-family: var(--font-heading);
+    font-size: 17px;
+    margin-bottom: 18px;
+}
+
+.resource-card h3 i,
+.resource-icon {
+    color: var(--accent);
+}
+
+.resource-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 9px;
+}
+
+.resource-links a,
+.resource-card a.resource-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    max-width: 100%;
+    padding: 8px 11px;
+    color: var(--muted);
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    font-size: 12px;
+    line-height: 1.4;
+    overflow-wrap: anywhere;
+    transition: color 0.25s ease, border-color 0.25s ease, background 0.25s ease;
+}
+
+.resource-links a:hover,
+.resource-card a.resource-link:hover {
+    color: var(--accent);
+    border-color: rgba(164, 231, 106, 0.35);
+    background: rgba(164, 231, 106, 0.06);
+}
+
+/* Alternative shared class names for simple resource lists */
+.resource-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 9px;
+    list-style: none;
+}
+
+.resource-list a {
+    color: var(--muted);
+    transition: color 0.25s ease;
+}
+
+.resource-list a:hover {
+    color: var(--accent);
+}
+
+/* =========================================
+   NEW SECTIONS - RESPONSIVE LAYOUT
+========================================= */
+
+@media (max-width: 768px) {
+    .resources-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .resource-card {
+        padding: 23px;
+    }
+
+    .certification-card {
+        padding: 24px;
+    }
+}
+
+@media (max-width: 480px) {
+    .certification-card {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 16px;
+        padding: 21px;
+    }
+
+    .certification-content h3,
+    .certification-card h3 {
+        font-size: 16px;
+    }
+
+    .resource-card {
+        padding: 20px;
+    }
+
+    .resource-card h3 {
+        font-size: 16px;
+    }
+
+    .resource-links a,
+    .resource-card a.resource-link {
+        font-size: 11px;
+    }
+}
+
